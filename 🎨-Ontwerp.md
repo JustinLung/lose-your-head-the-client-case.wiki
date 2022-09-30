@@ -13,10 +13,10 @@ Hieronder worden er een aantal papieren schetsen getoond.
 Hieronder worden de Hi-fi prototype getoond.
 
 ### Stories page Hi-Fi prototype
-![Detail Page Sketch](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/stories-page-prototype.jpg?raw=true)
+![Stories Page Sketch](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/stories-page-prototype.png?raw=true)
 
 ### Detail page prototype
-![Detail Page Sketch](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/detail-page-prototype.jpg?raw=true)
+![Detail Page Sketch](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/detail-page-prototype.png?raw=true)
 
 [Link](https://www.figma.com/file/KTwkcpRlF79REAxK4nbNmM/Ilojo-Bar-Stories?node-id=0%3A1) naar figma file
 
