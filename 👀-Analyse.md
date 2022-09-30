@@ -1,0 +1,1 @@
+Tijdens de analysefase, hebben wij als groep van Ilojo Bar een debriefing gehouden met de opdrachtgever. 
