@@ -1,4 +1,5 @@
 🧭 Navigeer door deze wiki heen.
+- [🏡 Home](https://github.com/JustinLung/lose-your-head-the-client-case/wiki/)
 - [👀 Analyse](https://github.com/JustinLung/lose-your-head-the-client-case/wiki/%F0%9F%91%80-Analyse)
 - [🎨 Ontwerp](https://github.com/JustinLung/lose-your-head-the-client-case/wiki/%F0%9F%8E%A8-Ontwerp)
 - [🔨 Bouwen](https://github.com/JustinLung/lose-your-head-the-client-case/wiki/%F0%9F%94%A8-Bouwen)
