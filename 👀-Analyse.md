@@ -1,1 +1,1 @@
-Tijdens de analysefase, hebben wij als groep van Ilojo Bar een debriefing gehouden met de opdrachtgever. 
+Tijdens de analysefase, hebben wij als groep van Ilojo Bar een debriefing gehouden met de opdrachtgever. Als eerst hebben wij een datamodel geschetst om deze vervolgens in Prismic.io te zetten. Nadat we dit hebben gedaan, ben ik verder gegaan naar de ontwerpfase.
