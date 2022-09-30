@@ -1,6 +1,13 @@
-Na de analysefase, ben ik verder gegaan naar de ontwerpfase. Tijdens de ontwerpfase heb ik voor de Ilojo Bar applicatie een aantal schetsen gemaakt en een figma prototype. 
+Na de analysefase, ben ik verder gegaan naar de ontwerpfase. Tijdens de ontwerpfase, heb ik de [User Story](https://github.com/JustinLung/lose-your-head-the-client-case/wiki/%F0%9F%A6%B8%E2%80%8D%E2%99%80%EF%B8%8F-User-Story) ontleed naar een aantal Job Stories. Hierdoor ben ik erachter gekomen dat de website een overzichtspagina bevat met een aantal stories en een detail pagina met de stories getoond. Nadat ik dit heb gedaan, heb ik een aantal papieren schetsen gemaakt en vervolgens deze schetsen in een Hi-Fi Prototype ervan gemaakt.
 
 ## Papieren schetsen
+Hieronder worden de papieren schetsen getoond.
+
+### Stories page sketches
+![Detail Page Sketch](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/stories-page-sketch.jpg?raw=true)
+
+### Detail page sketches
+![Detail Page Sketch](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/detail-page-sketch.jpg?raw=true)
 
 ## Figma Prototype
 
