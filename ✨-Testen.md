@@ -10,6 +10,6 @@ Verder heb ik ook de HTML gevalideerd met behulp van de W3 Validator Tool. Hierb
 ## Performance
 Er waren een aantal dingen die verbeterd kon worden voor het verbeteren van de performance. Denk hierbij het beter optimaliseren van de images, images een width en height geven, ervoor zorgen dat tekst zichtbaar blijft tijdens het laden van webfonts etc. 
 
-![https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/lighthouse-performance-errors.png?raw=true](Lighthouse Image)
+![Lighthouse Image](https://raw.githubusercontent.com/JustinLung/lose-your-head-the-client-case/main/docs/lighthouse-performance-errors.png)
 
 Performance was het belangrijkste wat verbeterd moest worden, aangezien dit project moet draaien op oudere apparaten en browsers.
