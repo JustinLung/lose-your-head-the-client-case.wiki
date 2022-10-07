@@ -18,6 +18,9 @@ Hieronder worden de Hi-fi prototype getoond.
 ### Detail page prototype
 ![Detail Page Sketch](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/detail-page-prototype.png?raw=true)
 
-[Link](https://www.figma.com/file/KTwkcpRlF79REAxK4nbNmM/Ilojo-Bar-Stories?node-id=0%3A1) naar figma file
+[Link](https://www.figma.com/file/KTwkcpRlF79REAxK4nbNmM/Ilojo-Bar-Stories?node-id=0%3A1) naar Figma file
+
+### Feedback
+Zelf heb ik ook wat feedback ontvangen van een aantal docenten en studenten. Denk hierbij aan dat Femke (de opdrachtgever), eigenlijk de ramen van Ilojo Bar terug wilt zien. Ook de layout kon wat meer speels gemaakt worden.
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
