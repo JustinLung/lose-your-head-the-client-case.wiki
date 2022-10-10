@@ -17,4 +17,12 @@ Hieronder zie je een manier hoe ik data ophaal via HyGraph met behulp van GraphQ
 ### GSAP
 Hieronder zie je wat voorbeeld code hoe ik mijn animaties heb gemaakt met behulp van de Greensock Animation Library. Aangezien ik al wat ervaring had met GSAP, ging dit wat sneller dan gedacht.
 
+## Error States
+Tijdens het maken van dit project, heb ik een error state ontwikkelt, waarbij de gebruiker een bericht meekrijgt over dat er een pagina niet bestaat, of dat iets fout is met headless cms. 
+
+![Error 404](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/status-400.png?raw=true)
+![Error 500](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/status-500.png?raw=true)
+
 ![Sveltekit + GSAP](https://github.com/JustinLung/lose-your-head-the-client-case/blob/main/docs/sveltekit-gsap.png?raw=true)
+
+Na de bouwfase ben ik verder gegaan naar de testfase.
